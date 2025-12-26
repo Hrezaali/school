@@ -1,0 +1,12 @@
+{
+  "platform": "node",
+  "app": "sinahoosh",
+  "port": 3000,
+  "nodeVersion": "18",
+  "disks": [
+    {
+      "name": "ai-data",
+      "mountTo": "/data"
+    }
+  ]
+}

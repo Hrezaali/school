@@ -1,0 +1,46 @@
+{
+  "name": "sinahoosh-backend",
+  "version": "1.0.6",
+  "description": "Backend API",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon --ignore data/ server.js"
+  },
+  "dependencies": {
+    "@xenova/transformers": "^2.17.2",
+    "apache-arrow": "13.0.0",
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.8.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "date-fns": "^2.30.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-async-errors": "^3.1.1",
+    "express-rate-limit": "^7.1.5",
+    "fuzzball": "^2.2.3",
+    "helmet": "^7.1.0",
+    "ioredis": "^5.3.2",
+    "jsonwebtoken": "^9.0.2",
+    "mammoth": "^1.11.0",
+    "moment": "^2.30.1",
+    "mongoose": "^8.19.3",
+    "multer": "^2.0.2",
+    "nanoid": "^3.3.0",
+    "next": "^16.0.10",
+    "openai": "^4.20.1",
+    "pdf-parse": "^1.1.1",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "soap": "^0.45.0",
+    "vectordb": "0.4.10"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
